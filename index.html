@@ -574,7 +574,7 @@ An older acquaintance says: &lt;em&gt;&quot;You can stay at my place. No questio
 
 &lt;div class=&quot;choice&quot;&gt;&lt;&lt;link &quot;Refuse and keep looking&quot; &quot;End&quot;&gt;&gt;&lt;&lt;run setup.fx(0,1,-2,-1)&gt;&gt;&lt;&lt;set $result to &quot;You keep yourself safe. You&#39;re also exhausted, cold, and out of options for tonight.&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;&lt;/div&gt;
 
-&lt;div class=&quot;choice&quot;&gt;&lt;&lt;link &quot;Go to a youth drop-in centre&quot; &quot;End&quot;&gt;&gt;&lt;&lt;run setup.fx(0,0,0,1)&gt;&gt;&lt;&lt;set $result to &quot;They can give you a meal and a list of phone numbers. No beds tonight.&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;&lt;/div&gt;
+&lt;div class=&quot;choice&quot;&gt;&lt;&lt;link &quot;Go to a youth drop-in centre&quot; &quot;End&quot;&gt;&gt;&lt;&lt;run setup.fx(0,-1,0,1)&gt;&gt;&lt;&lt;set $result to &quot;They can give you a meal and a list of phone numbers. No beds tonight.&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;&lt;/div&gt;
 
 &lt;&lt;if $supports&gt;&gt;&lt;div class=&quot;support-choice&quot;&gt;&lt;&lt;link &quot;★ Tell your worker about the offer&quot; &quot;End&quot;&gt;&gt;&lt;&lt;run setup.fx(1,2,1,1)&gt;&gt;&lt;&lt;set $result to &quot;Your worker already has a plan: your room stays yours, and you don&#39;t have to bargain with anyone.&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;&lt;/div&gt;&lt;&lt;/if&gt;&gt;</tw-passagedata><tw-passagedata pid="12" name="End" tags="" position="1000,775" size="100,100">&lt;&lt;set _total to $money + $safety + $health + $connect&gt;&gt;
 &lt;h1&gt;
