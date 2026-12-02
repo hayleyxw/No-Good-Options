@@ -537,7 +537,7 @@ Your phone is how employers, shelters, and caseworkers reach you. The plan has l
 
 &lt;&lt;think &quot;If a person&#39;s income doesn&#39;t cover basic costs, what does it take for a short-term loan not to become a trap?&quot;&gt;&gt;
 
-&lt;div class=&quot;choice&quot;&gt;&lt;&lt;link &quot;Take the fast-cash loan&quot; &quot;S4&quot;&gt;&gt;&lt;&lt;run setup.fx(3,0,0,0)&gt;&gt;&lt;&lt;set $debt to $debt + 450, $result to &quot;You get $300 today. $450 is due in two weeks. Phone back on, but you&#39;ve just started owing someone with very high interest.&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;&lt;/div&gt;
+&lt;div class=&quot;choice&quot;&gt;&lt;&lt;link &quot;Take the fast-cash loan&quot; &quot;S4&quot;&gt;&gt;&lt;&lt;run setup.fx(3,-2,0,0)&gt;&gt;&lt;&lt;set $debt to $debt + 450, $result to &quot;You get $300 today. $450 is due in two weeks. Phone back on, but you&#39;ve just started owing someone with very high interest.&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;&lt;/div&gt;
 
 &lt;div class=&quot;choice&quot;&gt;&lt;&lt;link &quot;Let the phone lapse&quot; &quot;S4&quot;&gt;&gt;&lt;&lt;run setup.fx(0,-1,-1,-2)&gt;&gt;&lt;&lt;set $result to &quot;Calls go to a voicemail you can&#39;t open. You miss a callback and a caseworker appointment.&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;&lt;/div&gt;
 
